@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>朝晖青年志愿者服务团 - 智慧看板</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Custom Scrollbar for the dashboard look */
+      ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: rgba(0, 0, 0, 0.2); 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: rgba(251, 191, 36, 0.4); 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: rgba(251, 191, 36, 0.8); 
+      }
+      body {
+        background-color: #450a0a; /* Deep Red Base */
+        color: #fef3c7; /* Amber-100 Text */
+        overflow-x: hidden;
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+      }
+      .glass-panel {
+        background: rgba(69, 10, 10, 0.6);
+        backdrop-filter: blur(8px);
+        border: 1px solid rgba(251, 191, 36, 0.3);
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+      }
+      .text-glow {
+        text-shadow: 0 0 10px rgba(251, 191, 36, 0.5);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "recharts": "https://aistudiocdn.com/recharts@^3.5.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
